@@ -1,0 +1,11 @@
+langdetect==1.0.9
+nltk==3.9.1
+opustools-pkg==0.0.52
+pip==25.1
+protobuf==6.31.1
+sentencepiece==0.2.0
+setuptools==78.1.1
+torchaudio==2.6.0+cu118
+torchvision==0.21.0+cu118
+transformers==4.52.4
+wheel==0.45.1
